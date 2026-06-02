@@ -1,0 +1,41 @@
+2026-06-02 12:36:57,355 | INFO | REQUEST method=GET path=/ ip=127.0.0.1
+2026-06-02 12:36:57,358 | INFO | Health check root
+2026-06-02 12:36:57,359 | INFO | RESPONSE method=GET path=/ ip=127.0.0.1 status=200
+2026-06-02 12:37:14,386 | INFO | REQUEST method=POST path=/auth/login ip=127.0.0.1
+2026-06-02 12:37:14,463 | INFO | LOGIN_SUCCESS username=admin ip=127.0.0.1
+2026-06-02 12:37:14,464 | INFO | RESPONSE method=POST path=/auth/login ip=127.0.0.1 status=200
+2026-06-02 12:37:14,512 | INFO | REQUEST method=GET path=/auth/me ip=127.0.0.1
+2026-06-02 12:37:14,514 | INFO | AUTH_ME username=admin ip=127.0.0.1
+2026-06-02 12:37:14,515 | INFO | RESPONSE method=GET path=/auth/me ip=127.0.0.1 status=200
+2026-06-02 12:37:14,535 | INFO | REQUEST method=GET path=/telemetry/ ip=127.0.0.1
+2026-06-02 12:37:14,538 | INFO | READ_TELEMETRY username=admin ip=127.0.0.1
+2026-06-02 12:37:14,538 | INFO | RESPONSE method=GET path=/telemetry/ ip=127.0.0.1 status=200
+2026-06-02 12:37:14,567 | INFO | REQUEST method=GET path=/incidents/ ip=127.0.0.1
+2026-06-02 12:37:14,569 | INFO | READ_INCIDENTS username=admin ip=127.0.0.1
+2026-06-02 12:37:14,570 | INFO | RESPONSE method=GET path=/incidents/ ip=127.0.0.1 status=200
+2026-06-02 12:42:36,946 | INFO | REQUEST method=POST path=/auth/login ip=127.0.0.1
+2026-06-02 12:42:37,017 | WARNING | LOGIN_FAIL username=admin ip=127.0.0.1
+2026-06-02 12:42:37,018 | INFO | RESPONSE method=POST path=/auth/login ip=127.0.0.1 status=401
+2026-06-02 12:42:39,009 | INFO | REQUEST method=POST path=/auth/login ip=127.0.0.1
+2026-06-02 12:42:39,078 | WARNING | LOGIN_FAIL username=admin ip=127.0.0.1
+2026-06-02 12:42:39,079 | INFO | RESPONSE method=POST path=/auth/login ip=127.0.0.1 status=401
+2026-06-02 12:42:39,818 | INFO | REQUEST method=POST path=/auth/login ip=127.0.0.1
+2026-06-02 12:42:39,881 | WARNING | LOGIN_FAIL username=admin ip=127.0.0.1
+2026-06-02 12:42:39,881 | INFO | RESPONSE method=POST path=/auth/login ip=127.0.0.1 status=401
+2026-06-02 12:42:40,605 | INFO | REQUEST method=POST path=/auth/login ip=127.0.0.1
+2026-06-02 12:42:40,675 | WARNING | LOGIN_FAIL username=admin ip=127.0.0.1
+2026-06-02 12:42:40,676 | INFO | RESPONSE method=POST path=/auth/login ip=127.0.0.1 status=401
+2026-06-02 12:42:41,458 | INFO | REQUEST method=POST path=/auth/login ip=127.0.0.1
+2026-06-02 12:42:41,526 | WARNING | LOCKOUT_TRIGGERED ip=127.0.0.1 failed_attempts=5
+2026-06-02 12:42:41,526 | WARNING | LOGIN_FAIL username=admin ip=127.0.0.1
+2026-06-02 12:42:41,527 | INFO | RESPONSE method=POST path=/auth/login ip=127.0.0.1 status=401
+2026-06-02 12:42:42,438 | INFO | REQUEST method=POST path=/auth/login ip=127.0.0.1
+2026-06-02 12:42:42,440 | INFO | RESPONSE method=POST path=/auth/login ip=127.0.0.1 status=429
+2026-06-02 12:42:43,411 | INFO | REQUEST method=POST path=/auth/login ip=127.0.0.1
+2026-06-02 12:42:43,414 | INFO | RESPONSE method=POST path=/auth/login ip=127.0.0.1 status=429
+2026-06-02 12:42:45,413 | INFO | REQUEST method=POST path=/auth/login ip=127.0.0.1
+2026-06-02 12:42:45,415 | INFO | RESPONSE method=POST path=/auth/login ip=127.0.0.1 status=429
+2026-06-02 12:42:46,393 | INFO | REQUEST method=POST path=/auth/login ip=127.0.0.1
+2026-06-02 12:42:46,397 | INFO | RESPONSE method=POST path=/auth/login ip=127.0.0.1 status=429
+2026-06-02 12:42:50,745 | INFO | REQUEST method=POST path=/auth/login ip=127.0.0.1
+2026-06-02 12:42:50,747 | INFO | RESPONSE method=POST path=/auth/login ip=127.0.0.1 status=429
